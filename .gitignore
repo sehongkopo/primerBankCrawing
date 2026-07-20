@@ -1,0 +1,16 @@
+# 생성 결과물
+*.xlsx
+*.csv
+03_result/
+01_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
